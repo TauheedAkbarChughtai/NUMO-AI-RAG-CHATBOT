@@ -1,0 +1,27 @@
+/* frontend/styles/scrollbar.css */
+
+/* This custom class will hold all our scrollbar styles */
+.custom-scrollbar {
+    /* For Firefox */
+    scrollbar-width: thin;
+    scrollbar-color: #8b5cf6 rgba(0, 0, 0, 0.2); /* thumb-color track-color */
+  }
+  
+  /* For Webkit-based browsers (Chrome, Safari, Edge, etc.) */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px; /* How wide the scrollbar is */
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2); /* The background of the scrollbar track */
+    border-radius: 20px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #8b5cf6; /* The color of the draggable scrollbar thumb (purple-600) */
+    border-radius: 20px; /* Makes the thumb rounded */
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: #a78bfa; /* A lighter purple on hover (purple-500) */
+  }

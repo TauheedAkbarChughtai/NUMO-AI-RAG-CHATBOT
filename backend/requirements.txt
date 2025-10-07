@@ -1,0 +1,15 @@
+
+Flask
+Flask-Cors
+gunicorn
+waitress
+openai
+python-dotenv
+chromadb
+sentence-transformers
+torch
+open-clip-torch
+PyMuPDF
+pytesseract
+Pillow
+werkzeug

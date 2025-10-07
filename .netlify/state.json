@@ -1,0 +1,20 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "Islamabad",
+			"country": {
+				"code": "PK",
+				"name": "Pakistan"
+			},
+			"subdivision": {
+				"code": "IS",
+				"name": "Islamabad"
+			},
+			"timezone": "Asia/Karachi",
+			"latitude": 33.7233,
+			"longitude": 73.0435,
+			"postalCode": "44040"
+		},
+		"timestamp": 1759851835626
+	}
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Numo AI",
+  "description": "A frontend for a multimodal RAG chatbot that retrieves, reasons, and responds — across text, images, and data, featuring a glassmorphic UI and smooth animations.",
+  "requestFramePermissions": []
+}
